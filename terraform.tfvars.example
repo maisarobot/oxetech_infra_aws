@@ -1,0 +1,5 @@
+# Copie este arquivo para terraform.tfvars e troque a senha antes do apply.
+# Exemplo:
+# cp terraform.tfvars.example terraform.tfvars
+
+db_password = "TroqueEssaSenha123!"
