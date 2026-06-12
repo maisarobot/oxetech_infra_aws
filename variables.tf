@@ -42,5 +42,5 @@ variable "db_password" {
 variable "db_engine_version" {
   description = "Versão do PostgreSQL solicitada no desafio."
   type        = string
-  default     = "15.4"
+  default     = "15.18"
 }
